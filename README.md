@@ -19,7 +19,7 @@ The dashboard turns a 100-row sales dataset into a clear, interactive view of re
 <img width="1194" height="787" alt="Screenshot 2026-12-10 170953" src="https://github.com/user-attachments/assets/327b2d29-23f6-4806-bf4e-b67aa03907f0" />
 
 ## Files
-- `sales_dataset_100_rows.xlsx`: the dataset and dashboard workbook [DOWNLOAD HERE](https://docs.google.com/spreadsheets/d/1qsRzCNLdopPSlGtMTwvL6tCIR6s9zGYR/edit?usp=drive_link&ouid=112814614492604734960&rtpof=true&sd=true)
+- `sales_dataset_100_rows.xlsx`: [DOWNLOAD HERE](https://docs.google.com/spreadsheets/d/1qsRzCNLdopPSlGtMTwvL6tCIR6s9zGYR/edit?usp=drive_link&ouid=112814614492604734960&rtpof=true&sd=true)
   
 
 ## Tools & Techniques
