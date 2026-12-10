@@ -3,12 +3,19 @@ An interactive Excel dashboard analysing sales performance for De-Gadget's, a ga
 
 ## Table of Contents
 - [Overview](#Overview)
+- [Files](#Files)
+- [Tools & Techniques](#Tools-&-Techniques)
+- [Exploratory Data Analysis](#Exploratory-Data-Analysis)
+- [Excel Functions](#Excel-Functions)
+- [Insight](#Insight)
+- [Visualizations](#Visualizations)
+- [Recommendtion](#Recommendtion)
 
 ## Overview
 The dashboard turns a 100-row sales dataset into a clear, interactive view of revenue by month, product, city and quarter. Slicers let users filter by month and quarter, and a Dark/Color Mode toggle switches the theme.
 
 ## Files
-- `sales_dataset_100_rows.xlsx`: the dataset and dashboard workbook
+- `sales_dataset_100_rows.xlsx`: the dataset and dashboard workbook [DOWNLOAD HERE](https://docs.google.com/spreadsheets/d/1qsRzCNLdopPSlGtMTwvL6tCIR6s9zGYR/edit?usp=drive_link&ouid=112814614492604734960&rtpof=true&sd=true)
   
 
 ## Tools & Techniques
@@ -64,7 +71,7 @@ The Store asked to find
 - Revenue by Quarter (column chart)
 - % Contribution by Quarter (donut chart)
 
-**Recommendtion**
+## Recommendtion
 1. Revenue depends heavily on laptops and smartphones, so protect those lines.
 2. Sales are seasonal and front-loaded in Q1, so promotions should target the weak months.
 3. Lagos is the biggest untapped opportunity.
