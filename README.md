@@ -14,6 +14,10 @@ An interactive Excel dashboard analysing sales performance for De-Gadget's, a ga
 ## Overview
 The dashboard turns a 100-row sales dataset into a clear, interactive view of revenue by month, product, city and quarter. Slicers let users filter by month and quarter, and a Dark/Color Mode toggle switches the theme.
 
+<img width="1575" height="846" alt="Screenshot 2026-12-10 144600" src="https://github.com/user-attachments/assets/d8a66dc4-29a8-41b4-a581-df8d1e7a57f2" />
+<img width="1574" height="849" alt="Screenshot 2026-12-10 144531" src="https://github.com/user-attachments/assets/2acfed2e-6236-47b6-82ad-62ffd5419779" />
+<img width="1194" height="787" alt="Screenshot 2026-12-10 170953" src="https://github.com/user-attachments/assets/327b2d29-23f6-4806-bf4e-b67aa03907f0" />
+
 ## Files
 - `sales_dataset_100_rows.xlsx`: the dataset and dashboard workbook [DOWNLOAD HERE](https://docs.google.com/spreadsheets/d/1qsRzCNLdopPSlGtMTwvL6tCIR6s9zGYR/edit?usp=drive_link&ouid=112814614492604734960&rtpof=true&sd=true)
   
