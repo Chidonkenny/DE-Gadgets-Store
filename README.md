@@ -1,5 +1,9 @@
 # DE-Gadgets Sales Dashboard
 An interactive Excel dashboard analysing sales performance for De-Gadget's, a gadget retail business with stores across Nigeria.
+
+## Table of Contents
+- [Overview](#Overview)
+
 ## Overview
 The dashboard turns a 100-row sales dataset into a clear, interactive view of revenue by month, product, city and quarter. Slicers let users filter by month and quarter, and a Dark/Color Mode toggle switches the theme.
 
@@ -27,13 +31,31 @@ The Store asked to find
 =SUMIF(CleanedSales[Quarter],1,CleanedSales[Amount1])
 ```
 ```Excel
-=SUMIF(CleanedSales[Quarter],1,CleanedSales[Amount1])
+=SUM(CleanedSales[Amount1])
+```
+```Excel
+=SUMIF(CleanedSales[Product],M12,CleanedSales[Quantity])
+```
+```Excel
+=SUMIF(CleanedSales[Month Name],S12,CleanedSales[Amount1])
 ```
 
-## Key Metrics
-- **Total Revenue:** ₦36,965,000
-- **Average Sale:** ₦369,650
-- **Quantity Sold:** 348 units across 10 cities
+## Insight
+**Overall:** ₦36.97M revenue from 348 units across 10 cities, averaging ₦369,650 per sale.
+
+**Products**
+- Laptops lead at roughly ₦10M, followed by smartphones (about ₦7.5M) and tablets (about ₦5.5M).
+- These three drive most of the revenue.
+- Accessories (mouse, USB cable, keyboard, power bank) contribute very little.
+
+**Time**
+- Q1 is the strongest quarter at 37% of revenue, then Q2 at 27%, Q4 at 22% and Q3 at 14%.
+- January is the single best month at about ₦8M, with May and October as secondary peaks.
+- November, July and April are the weakest months.
+
+**Cities**
+- Ibadan leads at about ₦10M, ahead of Abeokuta and Kano at about ₦6M each.
+- Lagos and Ilorin sit at the bottom, which is surprising for a market as large as Lagos. That points to a stock, pricing or coverage issue rather than weak demand.
 
 ## Visualizations
 - Revenue by Month (column chart)
@@ -42,9 +64,10 @@ The Store asked to find
 - Revenue by Quarter (column chart)
 - % Contribution by Quarter (donut chart)
 
-## Key Findings
-1. The business generated ₦36,965,000 in revenue.
-2. A total of 348 units were sold across 10 cities.
-3. Q1 showed the strongest revenue contribution.
-4. Laptops made the highest sales of all products.
+**Recommendtion**
+1. Revenue depends heavily on laptops and smartphones, so protect those lines.
+2. Sales are seasonal and front-loaded in Q1, so promotions should target the weak months.
+3. Lagos is the biggest untapped opportunity.
+4. Bundling accessories with laptops could raise the average basket size.
+
 
